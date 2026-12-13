@@ -6,19 +6,25 @@ I’m a senior software engineer at **Metalab**. I build apps for the web, iOS, 
 
 [Visit my website ↗](https://juliahoang.com)　[Say hi on LinkedIn ↗](https://www.linkedin.com/in/juliahoang/)
 
+<br>
+<br>
+
 ## Featured builds
 
 ### ⏱️ [Pomo](https://pomo.juliahoang.com/) · Latest build
 
 **How much time do I have left?**<br>
-A little macOS timer I built for myself to make timeboxing feel effortless. Type `25m` for a focus session or `until 3pm` for a deadline. Keep track of time in your Mac’s menu bar or with a floating countdown that stays above your other apps.
+A little macOS timer I built to make timeboxing feel effortless. Type `25m` for a focus session or `until 3pm` for a deadline. Keep track of time in your Mac’s menu bar or with a floating countdown that stays above your other apps.
 
-Free and open-source.
+Free and open-source for everyone.
 
 ### 🖊️ [Notella](https://github.com/julhoang/Notella) (2021)
 
 **Where did I read that line?**<br>
-A Chrome extension for saving and organizing highlights from across the web, so the interesting things you read don’t get lost. Also help with focus! 
+A Chrome extension for highlighting, saving, and organizing the interesting things you read across the web. Designed to help you stay focused while reading and easily revisit what caught your attention.
+
+<br>
+<br>
 
 ## Hackathon projects
 A few things built with good company, tight deadlines, and plenty of coffee.
@@ -28,6 +34,9 @@ A few things built with good company, tight deadlines, and plenty of coffee.
 | [🏕️ ExploreBC](https://github.com/julhoang/wec-2023-neossat) | [🏆 1st place] Built in 8 hours at the Western Engineering Competition. Find hidden emoji to unlock facts about British Columbia’s nature, then take a quiz. |
 | [👩‍⚕️ MedMate](https://github.com/julhoang/code_hack_patient_app) | A 24-hour hackathon project exploring how a web app could make health data and records easier for patients to access. |
 | [🗒️ NoteNetwork](https://github.com/julhoang/notenetwork) | [3rd place] Built in 8 hours at the VikeLabs summer hackathon. A website where UVic students can share useful links for specific course.|
+
+<br>
+<br>
 
 <details>
 <summary>🕹️ An archive of older projects – where it all started</summary>
